@@ -31,7 +31,8 @@ jobs:
           ruff check .
       - name: Run tests
         run: |
-          pytest tests.py
+          pytest tests/
+
 
   build_and_push:
     needs: test
