@@ -4,3 +4,7 @@ class Calculator:
 
     def resta(self, a: int, b: int) -> int:
         return a - b
+
+
+# prueba de branch protection
+
